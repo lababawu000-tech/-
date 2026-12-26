@@ -1,0 +1,15 @@
+.why-list{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 4vw;margin-top:40px}
+.why-list>div{border-top:2px solid #bbd4ff;padding-top:22px}
+.why-list b,#process summary b{font:600 17px Consolas,monospace;color:#2358dc;margin-right:18px}
+.why-list p{font-size:16px;margin-bottom:0}
+#process{background:linear-gradient(110deg,#f1f6ff,white)}
+.deliver{padding:8px 0 22px;line-height:1.7;font-size:15px}
+.deliver span{color:#184bc8;font-weight:bold;margin-right:16px}
+#process .questions,#faq .questions{border-bottom:1px solid #d4dfef}
+#faq .questions p{padding-bottom:16px}
+#faq .primary{margin-top:14px}
+#packages .packages ul{padding-left:20px;margin:10px 0 24px}
+#packages .packages li{line-height:1.75;margin-bottom:6px}
+@media(min-width:971px){:is(#faq,#process)>.questions:first-child{position:static}:is(#faq,#process)>div:first-child{position:sticky;top:120px}}
+@media(max-width:970px){.why-list{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.why-list{grid-template-columns:1fr;gap:18px;margin-top:24px}.why-list>div{padding-top:16px}.why-list b{float:left;line-height:28px}.why-list h3{margin:0}.why-list p{font-size:15px;margin-top:6px}#process h2 br{display:none}#faq .questions summary{font-size:16px}}

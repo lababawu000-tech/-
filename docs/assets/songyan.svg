@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 80" role="img" aria-label="嵩研出海 SONGYAN GLOBAL">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".76" y2="1">
+      <stop stop-color="#46dcff"/><stop offset=".54" stop-color="#169fff"/><stop offset="1" stop-color="#0661d9"/>
+    </linearGradient>
+    <linearGradient id="sea" x1=".2" y1="1" x2=".85" y2="0">
+      <stop stop-color="#258eff"/><stop offset=".5" stop-color="#105ad8"/><stop offset="1" stop-color="#0044ac"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M6 48V27L34 0H108L89 18H42L26 33H44L62 48Z"/>
+  <path fill="#0055b9" opacity=".5" d="M6 48L26 33H44L62 48Z"/>
+  <path fill="url(#sea)" d="M102 32V53L74 80H0L19 62H66L82 47H64L46 32Z"/>
+  <path fill="#229eff" opacity=".52" d="M102 32L82 47H64L46 32Z"/>
+</svg>
