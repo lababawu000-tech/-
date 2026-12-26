@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS leads (
+ id TEXT PRIMARY KEY, created INTEGER NOT NULL, payload TEXT NOT NULL,
+ status TEXT NOT NULL DEFAULT '待跟进', memo TEXT NOT NULL DEFAULT '',
+ mail TEXT NOT NULL DEFAULT '待处理'
+);
+CREATE INDEX IF NOT EXISTS leads_created ON leads(created DESC);

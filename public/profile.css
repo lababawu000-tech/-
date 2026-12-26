@@ -1,0 +1,58 @@
+.profile-block{padding:clamp(60px,6.5vw,124px) var(--pad);border-bottom:1px solid #dce5f3;background:#fff;color:#0c1427;scroll-margin-top:12px}
+.profile-block :is(h1,h2){font-size:clamp(32px,3.4vw,68px);line-height:1.28;letter-spacing:-.035em;margin:20px 0 24px}
+.profile-block h3{font-size:clamp(19px,1.5vw,28px);margin:10px 0;line-height:1.45}
+.profile-block p{line-height:1.9;color:#36445a;font-size:clamp(15px,1.15vw,19px);margin:12px 0;letter-spacing:0}
+.profile-block :is(h1,h2) span,.profile-block a:not(.primary),#career b{color:#174edc}
+.profile-block a:not(.primary):hover{text-decoration:underline;text-underline-offset:5px}
+#strengths{display:grid;grid-template-columns:repeat(4,1fr);padding-block:clamp(44px,4vw,80px)}
+#strengths>div{padding-inline:2.3vw;border-left:1px solid #dce5f3}
+#strengths>div:first-child{padding-left:0;border:0}
+#strengths>div:last-child{padding-right:0}
+#strengths svg{width:29px;vertical-align:middle;stroke:#2057e5;stroke-width:1.5;fill:none;stroke-linejoin:round;stroke-linecap:round;margin-right:12px}
+#strengths strong{font-size:clamp(26px,2.35vw,48px);vertical-align:middle;color:#174edc}
+#strengths h3{margin-top:20px}
+#strengths p{margin-bottom:0;font-size:clamp(14px,1vw,18px)}
+.duo{display:grid;grid-template-columns:36fr 56fr;gap:7vw;align-items:start}
+.questions details{border-top:1px solid #d4dfef;padding:0}
+.questions summary{font-size:clamp(17px,1.4vw,24px);line-height:1.55;padding:19px 0;gap:16px}
+.questions details[open] summary{color:#174edc}
+.questions details p{margin:0 0 12px}
+.questions a{display:inline-block;margin:0 0 24px;font-weight:600}
+.bio{grid-template-columns:44fr 49fr;align-items:center}
+.bio img{display:block;width:100%;height:auto;border-radius:14px}
+.bio-links{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center;margin:28px 0;font-weight:600}
+.bio-links:last-child{margin-bottom:0}
+.about-page main{padding-top:82px}
+.about-hero{grid-template-columns:50fr 43fr;background:linear-gradient(115deg,#fff 35%,#eef5ff)}
+.about-hero h1{font-size:clamp(32px,4.1vw,80px)}
+#career ol{margin:0;padding:0;list-style:none}
+#career li{padding:0 0 38px 34px;position:relative;border-left:1px solid #c3d6fa;color:#101b34}
+#career li:last-child{padding-bottom:0;border-color:transparent}
+#career li:before{content:"";position:absolute;left:-6px;top:7px;width:11px;height:11px;border-radius:50%;background:#225ae9;box-shadow:0 0 0 5px #e6efff}
+#career b{font:700 20px/1.25 Arial,sans-serif}
+.company h2{font-size:clamp(26px,2.5vw,48px)}
+@media(min-width:971px){#career>div{position:sticky;top:128px}}
+@media(max-width:970px){
+ #strengths{grid-template-columns:1fr 1fr;gap:32px 5vw}
+ #strengths>div{padding:0;border:0}
+ .duo{grid-template-columns:1fr;gap:30px}
+ .about-page main{padding-top:68px}
+ .about-hero img{grid-row:1}
+ .bio img{max-width:600px}
+}
+@media(max-width:600px){
+ #strengths svg{width:21px;margin-right:5px}
+ #strengths strong{font-size:clamp(20px,5.7vw,29px)}
+ #strengths h3{font-size:16px;margin:12px 0 6px}
+ #strengths p{font-size:13px;line-height:1.65;margin-top:6px}
+ .profile-block :is(h1,h2){font-size:clamp(26px,7.8vw,38px);margin:15px 0}
+ .profile-block small{font-size:10px;letter-spacing:.08em}
+ .bio-links{gap:16px;font-size:14px}
+ .profile-block .primary{padding:14px 17px;gap:10px;font-size:14px}
+ .about-hero{padding-top:30px}
+ #career li{padding-left:20px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .entered{animation:profile-enter .5s ease-out both}
+ @keyframes profile-enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}

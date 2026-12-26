@@ -1,0 +1,14 @@
+:focus-visible{outline:3px solid #0085ff;outline-offset:3px;box-shadow:0 0 0 3px white}
+.skip-main{position:fixed;z-index:9999;top:12px;left:12px;transform:translateY(-180%);padding:12px 20px;background:#fff;color:#09378f;border-radius:6px}
+.skip-main:focus{transform:none}
+main[tabindex="-1"]:focus{outline:none;box-shadow:none}
+@media(max-width:970px),(orientation:portrait) and (max-width:1024px){
+ html:has(header.open){overflow:hidden}
+ header.open #main-nav{max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain}
+ #main-nav a,#main-nav button,#menu,dialog .close{min-height:44px}
+ input:not([type=radio],[type=checkbox]),select,textarea{font-size:16px!important;max-width:100%}
+ button,a,input,select,textarea{touch-action:manipulation}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

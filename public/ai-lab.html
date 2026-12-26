@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 应用演示 | 嵩研出海 SONGYAN GLOBAL</title><meta name="description" content="体验客户筛选、产品素材和询盘处理流程。"><link rel="icon" type="image/svg+xml" href="assets/songyan.svg"><meta property="og:site_name" content="嵩研出海 SONGYAN GLOBAL"><meta property="og:title" content="AI 应用演示 | 嵩研出海 SONGYAN GLOBAL"><meta name="theme-color" content="#0c328a"><link rel="stylesheet" href="style.css?v=global4"><script defer src="services.js?v=9"></script><script defer src="shared.js?v=10"></script><link rel="stylesheet" href="global.css"><link rel="stylesheet" href="theme.css?v=72"><link rel="stylesheet" href="profile.css?v=8"><script defer src="profile.js?v=8"></script><link rel="stylesheet" href="business.css?v=9"><link rel="stylesheet" href="portfolio.css?v=10"><script defer src="portfolio.js?v=10"></script><link rel="stylesheet" href="inquiry.css"><!-- seo:start -->
+<link rel="stylesheet" href="polish.css">
+<link rel="canonical" href="https://www.songaokeji.cv/ai-lab">
+<meta property="og:description" content="体验客户筛选、产品素材和询盘处理流程。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://www.songaokeji.cv/ai-lab">
+<meta property="og:image" content="https://www.songaokeji.cv/assets/0.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.songaokeji.cv/"},{"@type":"ListItem","position":2,"name":"AI 应用演示","item":"https://www.songaokeji.cv/ai-lab"}]}]}</script>
+<!-- seo:end --></head>
+<body class="work-page" id="top">
+<header class="dark"><a class="logo" href="/#home" aria-label="嵩研出海 SONGYAN GLOBAL，返回首页"><img src="assets/songyan.svg" alt=""><span class="wordmark"><strong>嵩研出海</strong><span lang="en">SONGYAN GLOBAL</span></span></a>
+<nav id="main-nav" aria-label="主导航">
+ <a href="/#home" >首页</a>
+ <div class="branch"><button aria-expanded="false" aria-controls="sites">建站服务</button>
+  <div id="sites" hidden><a href="/#services">全部服务</a><a data-shortcut href="/#industry">行业方案</a><a href="/#packages">合作与报价</a></div>
+ </div>
+ <div class="branch"><button aria-expanded="false" aria-controls="growth">出海营销</button>
+  <div id="growth" hidden></div>
+ </div>
+ <div class="branch"><button aria-expanded="false" aria-controls="ai-tools" class="active">AI 应用</button>
+  <div id="ai-tools" hidden><a data-shortcut href="ai-lab">AI 应用演示 ↗</a></div>
+ </div>
+ <a href="cases">案例中心</a>
+ <a href="about">关于我</a>
+ <a href="contact">联系我们</a>
+</nav>
+<a class="contact" href="contact#project">免费咨询 <i></i></a><button id="menu" aria-controls="main-nav" aria-label="导航菜单" aria-expanded="false">☰</button></header>
+<main class="portfolio">
+<section class="profile-block lab"><small>AI WORKFLOW　 /　 外贸应用演示</small><h1>把重复的工作交给工具</h1>
+<p>这里用虚构样例、预制素材和本地规则模拟工作流程。没有连接 AI 模型，输入仅在本页处理。</p>
+<div class="filters" role="group" aria-label="选择演示"><button aria-pressed="true">客户筛选</button><button aria-pressed="false">图片与视频</button><button aria-pressed="false">询盘整理</button></div>
+<article class="lab-panel"><div><h2>筛选潜在采购商</h2><p>从 4 家虚构企业中筛选符合目标市场与渠道的客户。实际开发前需人工核实资料。</p>
+<label>目标市场<select id="market"><option>美国</option><option>德国</option><option>全部</option></select></label><label>渠道类型<select id="type"><option>全部</option><option>经销商</option><option>零售商</option></select></label>
+<a href="contact?service=leads#project">咨询 AI 获客 ↗</a></div><div id="leads" aria-live="polite"></div></article>
+<article class="lab-panel" hidden><div><h2>从产品特写到通勤广告</h2><p>对照两种耳机创意构图。下方视频选项可播放本站的独立货轮宣传片示例。</p>
+<label>查看素材<select id="asset"><option>耳机 · 产品棚拍</option><option>耳机 · 通勤场景</option><option>货轮 · 官网短片</option></select></label><a href="contact?service=media#project">咨询图片与视频 ↗</a></div>
+<div><img id="creative" src="assets/3.webp" alt="耳机概念图"><video hidden controls playsinline muted preload="none" src="assets/hero-scrub.mp4"></video></div></article>
+<article class="lab-panel" hidden><div><h2>整理英文询盘</h2><p>试着修改型号、数量或交期。示例识别字母加数字的型号、pcs 或 units 数量，以及年-月-日格式的日期。</p>
+<label>模拟询盘<textarea id="inquiry" rows="4" maxlength="800">Please quote 500 pcs of AX-42 for delivery by 2027-06-15.</textarea></label><button id="extract">整理询盘 →</button></div>
+<div id="brief-result" aria-live="polite"></div></article></section></main>
+<footer class="sy-foot"><div class="sy-brand"><a href="/#home"><img src="assets/songyan.svg" alt=""> 嵩研出海</a><p>义乌市嵩研科技有限公司<br>Yiwu Songyan Technology Co., Ltd.</p></div>
+<div><strong>建站与推广</strong><a href="service-b2b">外贸独立站</a><a href="service-b2c">跨境商城</a><a href="service-seo">搜索优化</a><a href="ai-lab">AI 应用演示</a></div>
+<div><strong>了解嵩研</strong><a href="cases">案例中心</a><a href="about">关于我</a><a href="/#packages">合作与报价</a><a href="/#faq">常见问题</a></div>
+<div><strong>联系 Ethan</strong><a href="tel:+8615879909154">+86 158 7990 9154</a><a href="mailto:aosong813@gmail.com">aosong813@gmail.com</a><a href="contact#brief">企业微信 ↗</a><a href="contact#project">免费咨询 ↗</a></div>
+<div class="legal"><span>© 2026 嵩研出海</span><a href="privacy">隐私政策</a><a href="#top">返回顶部 ↑</a></div></footer><a class="quick" href="contact#project">免费咨询 ↗</a>
+</body></html>
